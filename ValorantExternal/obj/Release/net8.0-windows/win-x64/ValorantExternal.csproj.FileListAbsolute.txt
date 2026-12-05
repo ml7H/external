@@ -1,0 +1,4 @@
+C:\Users\marlo\Downloads\Cheat-External-main\ValorantExternal\obj\Release\net8.0-windows\win-x64\ValorantExternal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marlo\Downloads\Cheat-External-main\ValorantExternal\obj\Release\net8.0-windows\win-x64\ValorantExternal.AssemblyInfoInputs.cache
+C:\Users\marlo\Downloads\Cheat-External-main\ValorantExternal\obj\Release\net8.0-windows\win-x64\ValorantExternal.AssemblyInfo.cs
+C:\Users\marlo\Downloads\Cheat-External-main\ValorantExternal\obj\Release\net8.0-windows\win-x64\ValorantExternal.csproj.CoreCompileInputs.cache
